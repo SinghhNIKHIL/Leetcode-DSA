@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0867-transpose-matrix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0867-transpose-matrix) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Binary Search
 |  |
 | ------- |
@@ -29,4 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0867-transpose-matrix) |
+## String
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
