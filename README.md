@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0867-transpose-matrix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0867-transpose-matrix) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2404-most-frequent-even-element](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2404-most-frequent-even-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0001-two-sum) |
 | [0771-jewels-and-stones](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0771-jewels-and-stones) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2404-most-frequent-even-element](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2404-most-frequent-even-element) |
 ## Matrix
 |  |
 | ------- |
@@ -42,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+## Counting
+|  |
+| ------- |
+| [2404-most-frequent-even-element](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2404-most-frequent-even-element) |
 <!---LeetCode Topics End-->
