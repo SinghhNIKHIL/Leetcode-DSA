@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2206-divide-array-into-equal-pairs) |
 | [2404-most-frequent-even-element](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2404-most-frequent-even-element) |
+| [2418-sort-the-people](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2418-sort-the-people) |
 ## Binary Search
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2206-divide-array-into-equal-pairs](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2206-divide-array-into-equal-pairs) |
 | [2404-most-frequent-even-element](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2404-most-frequent-even-element) |
+| [2418-sort-the-people](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2418-sort-the-people) |
 ## Matrix
 |  |
 | ------- |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/0771-jewels-and-stones) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2418-sort-the-people](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2418-sort-the-people) |
 ## String Matching
 |  |
 | ------- |
@@ -55,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2206-divide-array-into-equal-pairs](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2206-divide-array-into-equal-pairs) |
+## Sorting
+|  |
+| ------- |
+| [2418-sort-the-people](https://github.com/SinghhNIKHIL/Leetcode-DSA/tree/master/2418-sort-the-people) |
 <!---LeetCode Topics End-->
