@@ -1,14 +1,14 @@
 class Solution {
-    public String[] sortPeople(String[] names, int[] heights) {
-        HashMap<Integer,String> map=new HashMap<>();
-        for(int i=0;i<heights.length;i++){
-            map.put(heights[i],names[i]);
+    public String[] sortPeople(String[] n, int[] h) {
+        HashMap<Integer,String> map = new HashMap<>();
+        for(int i=0;i<h.length;i++ ){
+            map.put(h[i],n[i]);
         }
-        Arrays.sort(heights);
-        String[] ans=new String[names.length];
+        Arrays.sort(h);
+        String[]  ans =new String[n.length];
         int i=0;
-        for(int j=heights.length-1;j>=0;j--){
-            ans[i]=map.get(heights[j]);
+        for(int j=h.length-1;j>=0;j--){
+            ans[i] = map.get(h[j]);
             i++;
         }
         return ans;
